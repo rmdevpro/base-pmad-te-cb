@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "base-pmad-te-cb"
-version = "0.1.0"
+version = "0.2.0"
 description = "Base Thought Engine for pMADs — Context Broker mode with conversation persistence"
 requires-python = ">=3.12"
 dependencies = [
